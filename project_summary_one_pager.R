@@ -1,4 +1,5 @@
 # Addiction Medicine Curriculum Outline
+# Goal: Develop residency curriculum
 PROJECT SUMMARY: Standardizing Addiction Medicine Training
 The Challenge: The "Complexity Gap"
 Addiction Medicine is transitioning from a "stabilization" model to an "expert consultant" model. Current fellowship resources are often limited to board-exam preparation, creating a gap between basic knowledge and the ACGME Level 4 Milestones required for independent, autonomous practice in high-complexity clinical scenarios.
